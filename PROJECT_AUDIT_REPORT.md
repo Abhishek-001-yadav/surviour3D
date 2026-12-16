@@ -1,6 +1,5 @@
 # Survivors3D – Project Audit Report
 
-**Source Repository:** `https://github.com/DawidJerka/Survivors3D.git` (commit `7ab573f`)  
 **Unity Version:** `6000.5.8f1` (`5cb7df797b7d`)  
 **Scope:** Full Architecture, C# Quality, Gameplay, Performance, Security & Project Integrity Audit (Phase 1)
 
