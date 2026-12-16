@@ -1,18 +1,12 @@
 # surviour3D
 
-> An exact project replica of the **Survivors3D** 3D sci-fi survivor-like action game built with **Unity 6 (`6000.5.8f1`)** and **Universal Render Pipeline (URP)**.
+> An project of the **Survivors3D** 3D sci-fi survivor-like action game built with **Unity 6 (`6000.5.8f1`)** and **Universal Render Pipeline (URP)**.
 
 ![Gameplay](Docs/Media/gameplay.gif)
 
 ---
 
-## Replica Description
 
-**Survivors3D_Replica** (`surviour3D`) is an exact, decoupled working copy of the **Survivors3D** Unity project, created for standalone experimentation, testing, and future development without modifying the original project directory or inheriting its prior Git history.
-
-- **Exact Parity:** Preserves all `3,816` project files (`831.27 MB`), `1,967` asset GUIDs, `.meta` metadata, ScriptableObjects, prefabs, scenes, animations, audio containers, and Unity project settings (`6000.5.8f1`).
-- **Decoupled Repository:** Initialized as a clean repository with Unity `.gitignore` rules (excluding `Library/`, `Temp/`, `Obj/`, `Build/`, `Logs/`, `UserSettings/`, and IDE cache folders) and Git LFS tracking via `.gitattributes`.
-- **Unmodified Baseline:** No refactoring, gameplay changes, or asset replacements have been applied in this replica baseline.
 
 ---
 
